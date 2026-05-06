@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberLink - URL Shortener</title>
+    <!-- Google Fonts for Neon Futuristic Vibe -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cyber-container">
+        <div class="cyber-box">
+            <h1 class="glitch" data-text="NeonLink">CyberLink</h1>
+            <p class="subtitle">Shorten your links, rule the matrix.</p>
+            
+            <form id="shorten-form">
+                <div class="input-group">
+                    <label for="longUrl">Original URL</label>
+                    <input type="url" id="longUrl" placeholder="https://example.com/very/long/path" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="customUrl">Custom name (Optional)</label>
+                    <input type="text" id="customUrl" placeholder="e.g. my-cool-link">
+                </div>
+                
+                <button type="submit" class="cyber-btn" id="submit-btn" disabled>
+                    <span class="btn-text">INITIALIZE_LINK</span>
+                </button>
+            </form>
+
+            <div id="result-container" class="hidden">
+                <p class="success-text">Link Generated Successfully:</p>
+                <div class="result-box">
+                    <a id="short-url-link" href="#" target="_blank"></a>
+                    <button class="icon-btn" id="copy-btn" title="Copy to clipboard">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                    </button>
+                </div>
+                <div id="copy-feedback" class="copy-feedback hidden">Copied to clipboard!</div>
+            </div>
+
+            <!-- Loader -->
+            <div id="loader" class="loader hidden">
+                <div class="spinner"></div>
+                <p>Verifying link integrity...</p>
+            </div>
+        </div>
+        <div class="background-elements">
+            <img src="./videos/placidplace-lightspeed-10957.gif" alt="gif" class="grid">
+            <div class="glow-circle blue"></div>
+            <div class="glow-circle pink"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
